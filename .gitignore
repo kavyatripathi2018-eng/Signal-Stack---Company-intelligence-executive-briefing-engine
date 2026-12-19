@@ -1,0 +1,9 @@
+.env
+myenv/
+venv/
+__pycache__/
+*.pyc
+scheduler_state.json
+.claude/settings.local.json
+.streamlit/secrets.toml
+.claude/

@@ -1,0 +1,16 @@
+streamlit==1.68.0
+httpx
+trafilatura
+feedparser
+ddgs
+sqlmodel
+apscheduler>=3.10,<4
+rapidfuzz
+pandas
+openpyxl
+pypdf
+beautifulsoup4
+groq
+python-dotenv
+markdown
+tzdata
